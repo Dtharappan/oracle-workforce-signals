@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Large source snapshots and local analytical outputs are not needed at runtime.
+data/raw/
+data/processed/
+output/
+dashboard/screenshots/
+
+# Local editor and OS files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

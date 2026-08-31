@@ -1,0 +1,21 @@
+{
+  "source_records": 2147,
+  "unique_clean_job_ids": 2145,
+  "duplicate_job_ids_in_clean_data": 0,
+  "published_datetime_complete": 2145,
+  "published_datetime_missing": 0,
+  "all_timestamps_utc": true,
+  "all_timestamps_have_seconds": true,
+  "date_parse_errors": 0,
+  "country_name_complete": true,
+  "normalized_location_complete": true,
+  "unique_job_location_pairs": 2791,
+  "collection_datetime_utc": "2026-08-17T08:54:00Z",
+  "unknown_job_family_rows": 0,
+  "other_unclear_business_unit_rows": 1844,
+  "layoff_source_rows": 22,
+  "distinct_layoff_events": 8,
+  "layoff_rows_without_source_url": 0,
+  "major_comparison_date": "2026-03-31",
+  "status": "PASS"
+}

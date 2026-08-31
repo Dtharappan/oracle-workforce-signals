@@ -1,0 +1,26 @@
+{
+  "families": {
+    "AI / ML / Data Science": ["artificial intelligence", "machine learning", "data scientist", "data science", "generative ai", "genai", "large language model", "llm", "deep learning", "nlp", "computer vision", "applied scientist"],
+    "Cybersecurity": ["cybersecurity", "cyber security", "security engineer", "security analyst", "threat", "soc analyst", "identity and access", "iam"],
+    "Cloud / Infrastructure": ["cloud", "oracle cloud infrastructure", "oci", "infrastructure", "data center", "datacenter", "site reliability", "sre", "devops", "kubernetes", "network engineer"],
+    "Software Engineering": ["software", "developer", "development engineer", "programmer", "applications engineer", "member of technical staff", "quality engineer", "qa engineer", "test engineer"],
+    "Sales": ["sales", "account executive", "business development", "pre-sales", "presales", "sales representative"],
+    "Consulting": ["consultant", "consulting", "implementation"],
+    "Product": ["product manager", "product management", "product owner", "product strategy"],
+    "Customer Support / Success": ["customer success", "customer support", "technical support", "support engineer", "customer service"],
+    "Finance": ["finance", "financial", "accounting", "accountant", "tax", "treasury", "audit"],
+    "HR / Talent": ["human resources", "talent acquisition", "recruiter", "recruiting", "people operations", "hr ", "hrbp"],
+    "Operations": ["operations", "supply chain", "procurement", "facilities", "logistics", "project manager", "program manager"]
+  },
+  "flags": {
+    "ai_ml": ["artificial intelligence", "machine learning", "data scientist", "data science", "generative ai", "genai", "large language model", "llm", "deep learning", "nlp", "computer vision", "ai engineer", "applied scientist"],
+    "cloud": ["cloud", "oracle cloud infrastructure", "oci", "infrastructure as a service", "iaas", "kubernetes", "data center", "datacenter", "site reliability", "sre"],
+    "engineering": ["engineer", "engineering", "developer", "software", "programmer", "architect", "member of technical staff", "devops", "site reliability", "quality assurance", "qa ", "test automation"]
+  },
+  "business_units": {
+    "OCI": ["oracle cloud infrastructure", "oci"],
+    "Oracle Health / Cerner": ["oracle health", "cerner"],
+    "NetSuite": ["netsuite", "nsgbu"],
+    "Oracle Cloud": ["oracle cloud", "fusion cloud", "cloud applications"]
+  }
+}
